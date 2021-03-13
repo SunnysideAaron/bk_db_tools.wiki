@@ -60,6 +60,7 @@ Example calls:
 `python bks_db_tools.py --importcsv input/csv/lookup_tables/lt_star.csv`
 
 ## sql File Execution
+loads a .sql file and runs the statements on the database. End statements with ";" to include multiple statements in the same file.
 
 ## xlsx Importer
 Works very similar to the [csv Importer](#csv-Importer) except:
