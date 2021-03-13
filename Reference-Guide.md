@@ -133,10 +133,13 @@ Example call:
 
 ## Additional Tools / Examples
 ### Importing from an API
+Example file: summoners_war_0_1_0/input/swex/import_swarfarm.py
 
 ### Importing a JSON File
+Example file: summoners_war_0_1_0/input/swex/import_swex.py
 
 ### Creating a web page
+Creating websites are at the moment outside the scope of BKsDBTools. Occasionally spreadsheets just might not be the right tool for the job. See (FILL IN LINK WHEN CREATED) as an example of creating a very basic site using [Bottle](https://bottlepy.org/docs/dev/).
 
 ## Warning about openpyxl limitations
 Unfortunately openpyxl does not support all the features of a typical Excel file. Unsupported features get removed from the file when openpyxl writes the file. Known things that will be removed:
