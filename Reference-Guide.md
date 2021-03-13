@@ -142,8 +142,6 @@ Example file: summoners_war_0_1_0/input/swex/import_swex.py
 Creating websites are at the moment outside the scope of BKsDBTools. Occasionally spreadsheets just might not be the right tool for the job. See (FILL IN LINK WHEN CREATED) as an example of creating a very basic site using [Bottle](https://bottlepy.org/docs/dev/).
 
 ## Warning about openpyxl limitations
-Unfortunately openpyxl does not support all the features of a typical Excel file. Unsupported features get removed from the file when openpyxl writes the file. Known things that will be removed:
-* buttons
-* data validation (drop down lists)
+Unfortunately openpyxl does not support all the features of a typical Excel file. Unsupported features get removed from the file when openpyxl writes the file. Known things that will be removed include buttons and data validation (drop down lists). There are probably other things so be careful when making complex sheets. Save and test often.
 
 This can be circumnavigated by writing to one file and referencing the write file in another file. See summoners_war_0_1_0\input settings_example_open_other_first.xlsx for an example.
