@@ -5,7 +5,7 @@
 * [sql File Execution](#sql-File-Execution)
 * [xlsx Importer](#xlsx-Importer)  
 * [xlsx Data Replace](#xlsx-Data-Replace) 
-* [xlsx Exporter](#xlsx-Exporter)
+* [xlsx Dump](#xlsx-Dump)
 * Additional Tools / Examples  
   * [Importing from an API](#Importing-from-an-API) 
   * [Importing a JSON File](#Importing-a-JSON-File)
@@ -125,7 +125,7 @@ Example call:
  
 `python bks_db_tools.py -s output/xlsx_reports/rune_management.py`
 
-## xlsx Exporter
+## xlsx Dump
 
 ## Additional Tools / Examples
 ### Importing from an API
