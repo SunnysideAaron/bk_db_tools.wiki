@@ -1,5 +1,7 @@
 ## Table of Contents  
 * [csv Importer](#csv-Importer)
+* [Export sql to xlsx](#Export-sql-to-xlsx)
+* [Script Execution](#Script-Execution)
 * [sql File Execution](#sql-File-Execution)
 * [xlsx Importer](#xlsx-Importer)  
 * [xlsx Data Replace](#xlsx-Data-Replace) 
@@ -58,6 +60,16 @@ Example calls:
 `python bks_db_tools.py --importcsv input/csv/lookup_tables`
 
 `python bks_db_tools.py --importcsv input/csv/lookup_tables/lt_star.csv`
+
+## Export sql to xlsx
+This is old and waiting to be removed. Use [sql File Execution](#sql-File-Execution) instead
+
+## Script Execution
+Loads a python file/class and calls the run_script() method. Useful to reuse code / connections already included with BKsDBTools.
+
+Example call:
+ 
+`python bks_db_tools.py --script input/swex/import_swex.py`
 
 ## sql File Execution
 loads a .sql file and runs the statements on the database. End statements with ";" to include multiple statements in the same file. SELECT statements export results to a xlsx (default) or csv file.
