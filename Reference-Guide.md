@@ -97,8 +97,9 @@ Example call:
 `python bks_db_tools.py --importxlsx input/settings_other.xlsx`
 
 ## xlsx Data Replace
-A special script that replaces data in specific cells of a .xlsx file of the same name. Useful to create workbooks with formulas formating etc and overwrite the data from the database as needed.
-* lastRow and lastColumn are optional. If excluded any cell with data is deleted before being overwritten
+A special script that replaces data in specific cells of a .xlsx file of the same name. Useful to create workbooks with formulas formating etc and overwrite the data from the database as needed. **[Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)**
+* lastRow is optional. If excluded, any remaining cells in row with data is deleted before being overwritten.
+* lastColumn is optional. If excluded, columns deleted is determined by select statement.
 * multiple sheets can be updated from the same file.
 
 example file:
