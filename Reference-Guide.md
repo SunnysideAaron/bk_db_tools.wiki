@@ -94,6 +94,36 @@ Example call:
 `python bks_db_tools.py --importxlsx input/settings_other.xlsx`
 
 ## xlsx Data Replace
+A special script that replaces data in specific cells of a .xlsx file of the same name. Useful to create workbooks with formulas formating etc and overwrite the data from the database as needed.
+* lastRow and lastColumn are optional. If excluded any cell with data is deleted before being overwritten
+* multiple sheets can be updated from the same file.
+
+example file:
+
+    from src.xlsx_data_replace import XlsxDataReplace
+    
+    class RuneManagement(XlsxDataReplace):
+        dataSets = [
+            {
+                'sheetName':'inventory',
+                'firstColumn':1,
+                'firstRow':10,
+                'lastRow':15,
+                'sql':"""
+                select sxr.slot_no
+                , count(sxr.rune_id) as 'count'
+                from swex_runes sxr 
+                where sxr.occupied_id = 0
+                and sxr.upgrade_curr >= 3
+                group by sxr.slot_no
+                order by sxr.slot_no;
+                """
+            },
+        ]
+
+Example call:
+ 
+`python bks_db_tools.py -s output/xlsx_reports/rune_management.py`
 
 ## xlsx Exporter
 
