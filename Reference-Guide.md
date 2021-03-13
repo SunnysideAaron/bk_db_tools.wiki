@@ -10,6 +10,9 @@
   * [Importing from an API](#Importing-from-an-API) 
   * [Importing a JSON File](#Importing-a-JSON-File)
   * [Creating a web page](#Creating-a-web-page)  
+* [Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)
+
+**Note:** The SummoneRs War "module" is included and can provide examples on how to to use BKsDBTools.
 
 ## csv Importer
 Imports a directory of .csv files (or file) into the database as tables. 
@@ -133,3 +136,10 @@ Example call:
 ### Importing a JSON File
 
 ### Creating a web page
+
+## Warning about openpyxl limitations
+Unfortunately openpyxl does not support all the features of a typical Excel file. Unsupported features get removed from the file when openpyxl writes the file. Known things that will be removed:
+* buttons
+* data validation (drop down lists)
+
+This can be circumnavigated by writing to one file and referencing the write file in another file. See summoners_war_0_1_0\input settings_example_open_other_first.xlsx for an example.
