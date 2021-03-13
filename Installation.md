@@ -19,4 +19,5 @@
     - Microsoft Excel
     - [OpenOffice](https://www.openoffice.org/)
     - Google Sheets is not recommended. Google Sheets is awesome but gives up the ghost on large data sets.
-2. A SQL editor is optional but probably helpful. As of 2021-03 BKsDBTools is setup to work with SQLite but could be easily setup to work with any db. Personally I like [DB Browser for SQLite](https://sqlitebrowser.org/)
+2. A SQL editor is optional but probably helpful. Personally I like [DB Browser for SQLite](https://sqlitebrowser.org/)
+    - As of 2021-03 BKsDBTools is setup to work with SQLite but could be easily setup to work with any db. 
