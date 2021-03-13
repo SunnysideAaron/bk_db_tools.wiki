@@ -4,7 +4,8 @@ BKsDBTools is a set of tools to very rapidly work with a relational database. Pr
 BKsDBTools is not meant to replace more robust or complete options. Some ideas of where it might be particularly useful:
 * Database prototyping
 * Business analytics
-* if you don't have time (or desire) to create a full application for your users.
+* Getting data to spreadsheet power users
+* If you don't have time (or desire) to create a more robust application for your users.
 
 [[Installation|Installation]]
 
