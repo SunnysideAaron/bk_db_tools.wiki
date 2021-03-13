@@ -2,7 +2,7 @@
 * [Getting Started](#Getting-Started)
 * [Raw SQL Reports](#Raw-SQL-Reports)
 * [Database Dump to Excel](#Database-Dump-to-Excel)
-* [Rune Management](#Rune_Management) **
+* [Rune Management](#Rune-Management) **
 * [Manage Settings](#Manage-Settings) **
 * [Tier Lists](#Tier-Lists) ***
 * [Artifact Management](#Artifact-Management) **
