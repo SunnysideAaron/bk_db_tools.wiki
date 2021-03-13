@@ -11,8 +11,8 @@ BKsDBTools is not meant to replace more robust or complete options. Some ideas o
 
 [[How-to guides|How-to guides]]
 
-[[SummoneRs War "Module"|SummoneRs War "Module"]]
-
 [[Reference Guide|Reference Guide]]
+
+[[SummoneRs War "Module"|SummoneRs War "Module"]]
 
 [[Changelog|Changelog]]
