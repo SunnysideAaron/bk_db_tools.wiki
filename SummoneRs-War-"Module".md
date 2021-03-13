@@ -19,7 +19,23 @@
 6. You should now have a database with all kinds of wonderful data to play with! Different reports / functions are explained below. Perhaps start with [Raw SQL Reports](#Raw-SQL-Reports)
 
 ## Raw SQL Reports
-kfj saldfjsl
+The fastest way to get custom data pulls out of the database. Write a sql query, run a command, and get an excel file. 
+
+* `python bks_db_tools.py --executesql output/sql/broken_sets.sql`
+    - Run 1 report.
+* `python bks_db_tools.py --executesql output/sql/`
+    - Run all reports. Wait till you've loaded your initial [default settings](#Manage-Settings) to run this.
+
+Don't worry if you don't know how to write sql. Several have already been written:
+* broken_sets.sql
+* built_nat_3s_needing_skillups.sql
+* missing_runes_and_artifacts.sql
+* rune_inventory_by_set.sql
+* rune_inventory_by_set_and_slot.sql
+* rune_inventory_by_slot.sql
+* rune_usage_trends_by_set.sql
+* rune_usage_trends_by_slot_246.sql
+* and others!
 
 ## Manage Settings
 
