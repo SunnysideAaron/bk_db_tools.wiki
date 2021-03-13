@@ -130,7 +130,7 @@ Example call:
 `python bks_db_tools.py -s output/xlsx_reports/rune_management.py`
 
 ## xlsx Dump
-Dumps tables and views data out to a data dump xlsx file as separate sheets. Useful if users just want all the data in spreadsheet form. It's not recommended that users actually edit the dump file but reference it from their own sheets instead. **[Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)**
+Dumps tables and views data out to a data dump xlsx file as separate sheets. Useful if users just want all the data in spreadsheet form. It's not recommended that users edit the dump file directly. They can reference it from their own sheets. Or copy the data manually. **[Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)**
 
 Example calls:
  
