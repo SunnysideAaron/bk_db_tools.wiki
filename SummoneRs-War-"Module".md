@@ -15,7 +15,7 @@
             - [Update to BlueStacks post](https://www.reddit.com/r/summonerswar/comments/lsiyr5/update_to_using_swex_with_bluestacks_to_get_json/)
         - [Reddit post about SWEX](https://www.reddit.com/r/summonerswar/comments/cxwkav/summoners_war_exporter_swex_everything_you_need/)
         - [Seiishizo's guide to using NoxPlayer to get SWEX](https://www.youtube.com/watch?v=ATxsIAgQCj4&t=350s)
-    2. Place your SWEX file into BKsDBTools\summoners_war_0_1_0\input directory
+    2. Place your SWEX file into the `BKsDBTools\summoners_war_0_1_0\input` directory
     3. `python bks_db_tools.py --script input/import_swex.py`
     4. Repeat this step when ever you want updated SWEX data.
 
