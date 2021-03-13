@@ -1,7 +1,7 @@
 ## Table of Contents  
 [Emphasis](csv importer)
 
-[sfdhsk](#csv-importer)
+[sfdhsk](#csv-Importer)
 
 [Emphasis](#emphasis)
 [csv Importer](csv importer)  
@@ -9,7 +9,7 @@
 [Emphasis](#emphasis) 
 
 
-## csv importer
+## csv Importer
 Imports a directory of files (or file) into the database as tables. 
 * Each table's name will be the files name.
 * Each column name is the first row. 
