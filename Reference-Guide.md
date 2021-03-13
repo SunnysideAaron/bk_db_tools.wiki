@@ -1,16 +1,16 @@
 ## Table of Contents  
-[Emphasis](csv importer)
-
-[sfdhsk](#csv-Importer)
-
-[Emphasis](#emphasis)
-[csv Importer](csv importer)  
-
-[Emphasis](#emphasis) 
-
+* [csv Importer](#csv-Importer)
+* [sql File Execution](#sql-File-Execution)
+* [xlsx Importer](#xlsx-Importer)  
+* [xlsx Data Replace](#xlsx-Data-Replace) 
+* [xlsx Exporter](#xlsx-Exporter)
+* Additional Tools / Examples  
+  * [Importing from an API](#Importing-from-an-API) 
+  * [Importing a JSON File](#Importing-a-JSON-File)
+  * [Creating a web page](#Creating-a-web-page)  
 
 ## csv Importer
-Imports a directory of files (or file) into the database as tables. 
+Imports a directory of .csv files (or file) into the database as tables. 
 * Each table's name will be the files name.
 * Each column name is the first row. 
 * Data types of columns is determined by the data types of the 2nd row.
@@ -59,15 +59,15 @@ Example calls:
 
 `python bks_db_tools.py --importcsv input/csv/lookup_tables/lt_star.csv`
 
-## .sql File Execution
+## sql File Execution
 
-## .xlsx Importer
+## xlsx Importer
 
-## .xlsx Data Replace
+## xlsx Data Replace
 
-## .xlsx Exporter
+## xlsx Exporter
 
-## Additional Misc Tools / Examples
+## Additional Tools / Examples
 ### Importing from an API
 
 ### Importing a JSON File
