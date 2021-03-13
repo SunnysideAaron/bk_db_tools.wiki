@@ -27,7 +27,7 @@
 ## Database Dump to Excel
 If you aren't comfortable working with python / sql you can dump tables and views out to a .xlsx (spreadsheet) file. `\summoners_war_0_1_0\output\data_dump.xlsx` Each table and view outputs to a different sheet. You can then reference the dump file or manually copy the data from there. Because of limitations in openpyxl it is not recommended to make your own sheets in data_dump.xlsx directly.
 
-
+[[Reference Guide: xlsx-Dump|Reference-Guide#xlsx-Dump]]
 
 ## Manage Settings
 4. Load initial default settings into the database
