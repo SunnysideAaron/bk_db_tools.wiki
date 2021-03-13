@@ -130,6 +130,18 @@ Example call:
 `python bks_db_tools.py -s output/xlsx_reports/rune_management.py`
 
 ## xlsx Dump
+Dumps tables and views data out to a data dump xlsx file as separate sheets. Useful if users just want all the data in spreadsheet form. It's not recommended that users actually edit the dump file but reference it from their own sheets instead. **[Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)**
+
+Example calls:
+ 
+`python bks_db_tools.py --xlsxdump lt_unit_style`
+* Dumps the lt_unit_style table.
+
+`python bks_db_tools.py --xlsxdump lt_%`
+* Dumps all tables and views that start with "lt_".
+
+`python bks_db_tools.py --xlsxdump %`
+* Dumps all tables and views.
 
 ## Additional Tools / Examples
 ### Importing from an API
