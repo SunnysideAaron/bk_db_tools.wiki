@@ -62,6 +62,15 @@ Example calls:
 ## sql File Execution
 
 ## xlsx Importer
+Works very similar to the [csv Importer](#csv-Importer) except:
+* works on .xlsx files
+* table names come from sheet names
+* sheets that end in "_ignore" are ignored and do not create a table.
+* columns that end in "_ignore" are ignored and do not create a table column.
+
+Example calls:
+ 
+`python bks_db_tools.py --importxlsx input/settings_other.xlsx`
 
 ## xlsx Data Replace
 
