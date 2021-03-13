@@ -1,8 +1,12 @@
 ## Table of Contents  
 * [Getting Started](#Getting-Started)
-* [Database Dump to Excel](#Database-Dump-to-Excel)
-* [Manage Settings](#Manage-Settings)
 * [Raw SQL Reports](#Raw-SQL-Reports)
+* [Database Dump to Excel](#Database-Dump-to-Excel)
+* [Rune Management](#Rune_Management) **
+* [Manage Settings](#Manage-Settings) **
+* [Tier Lists](#Tier-Lists) ***
+* [Artifact Management](#Artifact-Management) **
+
 
 ## Getting Started
 1. [[Install BKsDBTools|Installation]]
@@ -24,16 +28,6 @@
     4. Repeat this step when ever you want updated SWEX data.
 6. You should now have a database with all kinds of wonderful data to play with! Different reports / functions are explained below. Perhaps start with [Raw SQL Reports](#Raw-SQL-Reports)
 
-## Database Dump to Excel
-If you aren't comfortable working with python / sql you can dump tables and views out to a .xlsx (spreadsheet) file. `\summoners_war_0_1_0\output\data_dump.xlsx` Each table and view outputs to a different sheet. You can then reference the dump file or manually copy the data from there. Because of limitations in openpyxl it is not recommended to make your own sheets in data_dump.xlsx directly.
-
-[[Reference Guide: xlsx-Dump|Reference-Guide#xlsx-Dump]]
-
-## Manage Settings
-4. Load initial default settings into the database
-    - `fs`
-    - See [Manage Settings](#Manage-Settings) For how to change your settings.
-
 ## Raw SQL Reports
 The fastest way to get custom data pulls out of the database. Write a sql query, run a command, then get a spreadsheet file. 
 
@@ -52,4 +46,20 @@ Don't worry if you don't know how to write sql. Several have already been writte
 * rune_usage_trends_by_set.sql
 * rune_usage_trends_by_slot_246.sql
 * and others!
+
+## Database Dump to Excel
+If you aren't comfortable working with python / sql you can dump tables and views out to a .xlsx (spreadsheet) file. `\summoners_war_0_1_0\output\data_dump.xlsx` Each table and view outputs to a different sheet. You can then reference the dump file or manually copy the data from there. Because of limitations in openpyxl it is not recommended to make your own sheets in data_dump.xlsx directly.
+
+[[Reference Guide: xlsx-Dump|Reference-Guide#xlsx-Dump]]
+
+## Rune Management
+
+## Manage Settings
+4. Load initial default settings into the database
+    - `fs`
+    - See [Manage Settings](#Manage-Settings) For how to change your settings.
+
+## Tier Lists
+
+## Artifact Management
 
