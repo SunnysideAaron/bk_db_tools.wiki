@@ -60,7 +60,15 @@ Example calls:
 `python bks_db_tools.py --importcsv input/csv/lookup_tables/lt_star.csv`
 
 ## sql File Execution
-loads a .sql file and runs the statements on the database. End statements with ";" to include multiple statements in the same file.
+loads a .sql file and runs the statements on the database. End statements with ";" to include multiple statements in the same file. SELECT statements export results to a xlsx (default) or csv file.
+
+Example calls:
+ 
+`python bks_db_tools.py --executesql input/sql/bdt_unit_priority.sql`
+
+`python bks_db_tools.py --executesql output/sql/broken_sets.sql`
+
+`python bks_db_tools.py --executesql output/sql/broken_sets.sql csv`
 
 ## xlsx Importer
 Works very similar to the [csv Importer](#csv-Importer) except:
@@ -69,7 +77,7 @@ Works very similar to the [csv Importer](#csv-Importer) except:
 * sheets that end in "_ignore" are ignored and do not create a table.
 * columns that end in "_ignore" are ignored and do not create a table column.
 
-Example calls:
+Example call:
  
 `python bks_db_tools.py --importxlsx input/settings_other.xlsx`
 
