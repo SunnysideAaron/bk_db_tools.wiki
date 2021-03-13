@@ -1,12 +1,46 @@
 ## .csv Importer
-Imports a directory of files (or file) into the database as tables. Each table's name will be the files name. Each column name is the first row. Data types of columns is determined by the data types of the 2nd row. Deletes any existing table with the same name first.
+Imports a directory of files (or file) into the database as tables. 
+* Each table's name will be the files name.
+* Each column name is the first row. 
+* Data types of columns is determined by the data types of the 2nd row.
+* Deletes any existing table with the same name first. 
+* Developers probably want to avoid spaces in the file name or first row.
 
 For example a file named lt_unit_style.csv
-`unit_style_id,unit_style,points`
-`1,Attack,1.0`
-`2,Defense,3.3`
+
+    unit_style_id,unit_style,points
+    1,Attack,1.0
+    2,Defense,3.3
 
 
+Would execute the equivalent sql:
+
+    DROP TABLE IF EXISTS lt_unit_style;
+    
+    CREATE TABLE lt_unit_style (
+      unit_style_id int
+    , unit_style text
+    , points real);
+
+    INSERT INTO lt_unit_style (
+      unit_style_id 
+    , unit_style 
+    , points
+    ) VALUES (
+      1
+    , Attack
+    , 1.0
+    );
+
+    INSERT INTO lt_unit_style (
+      unit_style_id 
+    , unit_style 
+    , points
+    ) VALUES (
+      2
+    , Defense
+    , 3.3
+    );
 
 Example calls:
  
