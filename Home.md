@@ -6,7 +6,10 @@ BKsDBTools is not meant to replace more robust or complete options. Some ideas o
 * Business analytics
 * if you don't have time (or desire) to create a full application for your users.
 
-* Installation
-* Create your own datasets
-* SummoneRs War
-* Changelog
+[[Installation|Installation]]
+
+[[Create your own datasets|Create your own datasets]]
+
+[[SummoneRs War|SummoneRs War]]
+
+[[Changelog|Changelog]]
