@@ -9,6 +9,8 @@ BKsDBTools is not meant to replace more robust or complete options. Some ideas o
 
 [[Installation|Installation]]
 
+[[Reference Guide|Reference Guide]]
+
 [[Create your own datasets|Create your own datasets]]
 
 [[SummoneRs War|SummoneRs War]]
