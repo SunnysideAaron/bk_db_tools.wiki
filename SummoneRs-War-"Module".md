@@ -1,3 +1,9 @@
+## Table of Contents  
+* [Getting Started](#Getting-Started)
+* [Database Dump to Excel](#Database-Dump-to-Excel)
+* [Manage Settings](#Manage-Settings)
+* [Raw SQL Reports](#Raw-SQL-Reports)
+
 ## Getting Started
 1. [[Install BKsDBTools|Installation]]
 2. Load lookup tables into the database.
@@ -18,6 +24,13 @@
     4. Repeat this step when ever you want updated SWEX data.
 6. You should now have a database with all kinds of wonderful data to play with! Different reports / functions are explained below. Perhaps start with [Raw SQL Reports](#Raw-SQL-Reports)
 
+## Database Dump to Excel
+
+## Manage Settings
+4. Load initial default settings into the database
+    - `fs`
+    - See [Manage Settings](#Manage-Settings) For how to change your settings.
+
 ## Raw SQL Reports
 The fastest way to get custom data pulls out of the database. Write a sql query, run a command, then get an excel file. 
 
@@ -37,12 +50,3 @@ Don't worry if you don't know how to write sql. Several have already been writte
 * rune_usage_trends_by_slot_246.sql
 * and others!
 
-## Manage Settings
-
-
-
-
-
-4. Load initial default settings into the database
-    - `fs`
-    - See [Manage Settings](#Manage-Settings) For how to change your settings.
