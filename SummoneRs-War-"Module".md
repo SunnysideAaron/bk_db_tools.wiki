@@ -19,7 +19,7 @@
 6. You should now have a database with all kinds of wonderful data to play with! Different reports / functions are explained below. Perhaps start with [Raw SQL Reports](#Raw-SQL-Reports)
 
 ## Raw SQL Reports
-The fastest way to get custom data pulls out of the database. Write a sql query, run a command, and get an excel file. 
+The fastest way to get custom data pulls out of the database. Write a sql query, run a command, then get an excel file. 
 
 * `python bks_db_tools.py --executesql output/sql/broken_sets.sql`
     - Run 1 report.
