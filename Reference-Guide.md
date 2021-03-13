@@ -1,3 +1,7 @@
+## Table of Contents  
+[.csv Importer](#.csv Importer)  
+[Emphasis](#emphasis) 
+
 ## .csv Importer
 Imports a directory of files (or file) into the database as tables. 
 * Each table's name will be the files name.
