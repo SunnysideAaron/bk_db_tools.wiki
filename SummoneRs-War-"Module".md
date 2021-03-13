@@ -25,6 +25,9 @@
 6. You should now have a database with all kinds of wonderful data to play with! Different reports / functions are explained below. Perhaps start with [Raw SQL Reports](#Raw-SQL-Reports)
 
 ## Database Dump to Excel
+If you aren't comfortable working with python / sql you can dump tables and views out to a .xlsx (spreadsheet) file. `\summoners_war_0_1_0\output\data_dump.xlsx` Each table and view outputs to a different sheet. You can then reference the dump file or manually copy the data from there. Because of limitations in openpyxl it is not recommended to make your own sheets in the data_dump.xlsx directly.
+
+
 
 ## Manage Settings
 4. Load initial default settings into the database
@@ -32,7 +35,7 @@
     - See [Manage Settings](#Manage-Settings) For how to change your settings.
 
 ## Raw SQL Reports
-The fastest way to get custom data pulls out of the database. Write a sql query, run a command, then get an excel file. 
+The fastest way to get custom data pulls out of the database. Write a sql query, run a command, then get a spreadsheet file. 
 
 * `python bks_db_tools.py --executesql output/sql/broken_sets.sql`
     - Run 1 report.
