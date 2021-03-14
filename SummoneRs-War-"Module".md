@@ -19,6 +19,11 @@
 4. Load [SWARFARM](https://swarfarm.com/) data into the database.
     - `python bks_db_tools.py --script input/import_swarfarm.py`
     - Repeat this step when ever SummoneRs War changes units. etc. After [SWARFARM](https://swarfarm.com/) has been updated.
+5. Load user settings tables into the database
+    - `python bks_db_tools.py --importxlsx input/settings/s_artifact.xlsx`
+        - This one has a lot of data and takes awhile. Be patient.
+    - `python bks_db_tools.py --importxlsx input/settings/s_other.xlsx`
+    - `python bks_db_tools.py --importxlsx input/settings/s_tier_list.xlsx`
 5. Load your [SWEX](https://github.com/Xzandro/sw-exporter) data into the database
     1. There are several different ways to get this file. Here are guides that you might find helpful:
         - [Reddit post about using BlueStacks to get SWEX](https://www.reddit.com/r/summonerswar/comments/lsiyr5/update_to_using_swex_with_bluestacks_to_get_json/)
@@ -61,7 +66,7 @@ Use this workbook to help manage your rune collection.
 2. Run `python bks_db_tools.py --script output/xlsx_reports/rune_management.py` to populate with your runes
 3. Open `\summoners_war_0_1_0\output\xlsx_reports\rune_management.xlsx`
 
-3 Sheets are included. [inventory](#inventory-sheet), [quality](#quality-sheet), and [gem grind](#gem-grind-sheet)
+Three Sheets are included: [inventory](#inventory-sheet), [quality](#quality-sheet), and [gem grind](#gem-grind-sheet)
 
 ### inventory sheet
 The inventory sheet is self explanatory. A quick little calculator can help you determine how many runes per slot, set, or set and slot to save. The other boxes will show you what kinds of runes you are using and where to either delete extras or focus on rolling more.
