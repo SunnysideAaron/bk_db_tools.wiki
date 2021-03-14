@@ -4,6 +4,8 @@
 * [Database Dump to Excel](#Database-Dump-to-Excel)
 * [Rune Management](#Rune-Management) **
 * [Manage Settings](#Manage-Settings) **
+* [Speed Charts](#Speed-Charts) **
+* [Unit Combat Speeds](#Unit-Combat-Speeds) **
 * [Tier Lists](#Tier-Lists) ***
 * [Artifact Management](#Artifact-Management) **
 
@@ -58,6 +60,10 @@ If you aren't comfortable working with python / sql you can dump tables and view
 4. Load initial default settings into the database
     - `fs`
     - See [Manage Settings](#Manage-Settings) For how to change your settings.
+
+## Speed Charts
+
+## Unit Combat Speeds
 
 ## Tier Lists
 
