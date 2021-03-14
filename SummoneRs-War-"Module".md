@@ -69,6 +69,16 @@ The inventory sheet is self explanatory. A quick little calculator can help you 
 ### quality sheet
 The quality sheet is written around the ideas originally posted on Reddit "[Rune Upgrading](https://old.reddit.com/r/summonerswar/comments/dm4vow/rune_upgrading/)" by ArchonMal. His [flowchart](https://i.imgur.com/QX3o3of.png) will also be helpful.
 
+1. Set your qualifiers at the top of the sheet. 
+    - Efficiency has also been added as an additional qualifier.
+    - The qualifiers are _why_ you are keeping a rune. Any that don't meet at least 1 qualifier is trash.
+2. The default sort order is by Efficiency. Improve runes from the top. Delete runes from the bottom.
+3. When your inventory is too full, set your qualifiers higher. Then, delete more runes from the bottom of the list.
+
+**Additional Notes**
+- The "Legendary Reappraise" column marks any legendary runes that don't meet any qualifiers. Save them for reappraisal stones.
+- The efficiency formula probably isn't "ideal". There are a few different ones in use. I couldn't find any exact formulas and did my best. I realized the _exact_ formula doesn't matter. It's just a way to compare runes to each other. As long as it tells which runes to improve it will do the job. If you care to change it the formula is stored in the swex_rune_efficiency view. The view is created in the import_swex.py file.
+
 ### gem grind sheet
 
 
