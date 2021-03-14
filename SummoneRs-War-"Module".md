@@ -5,7 +5,7 @@
 * [Rune Management](#Rune-Management)
 * [Manage Settings](#Manage-Settings)
 * [Speed Charts](#Speed-Charts)
-* [Unit Combat Speeds](#Unit-Combat-Speeds) **
+* [Unit Combat Speeds](#Unit-Combat-Speeds)
 * [Tier Lists](#Tier-Lists) ***
 * [Artifact Management](#Artifact-Management) **
 * [Credits](#Credits) **
