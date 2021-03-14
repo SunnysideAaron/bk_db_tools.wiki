@@ -138,7 +138,7 @@ Will help speed tune your entire unit box. It is based on the premise that you w
     - spd_tune_debuff
     - spd_tune_dmg
 2. Update unit_combat_speeds with your units and settings
-    - `python bks_db_tools.py --script output/xlsx_reports/unit_combat_speeds.xlsx`
+    - `python bks_db_tools.py --script output/xlsx_reports/unit_combat_speeds.py`
     - Pulls in all monsters > 35. 
     - Default sort is base_spd + rune_spd. You might notice it's not sorted 100% by combat speed. 
 3. Open the spreadsheet
