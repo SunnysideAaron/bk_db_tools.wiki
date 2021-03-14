@@ -67,8 +67,10 @@ Use this workbook to help manage your rune collection.
 The inventory sheet is self explanatory. A quick little calculator can help you determine how many runes per slot, set, or set and slot to save. The other boxes will show you what kinds of runes you are using and where to either delete extras or focus on rolling more.
 
 ### quality sheet
+The quality sheet is written around the ideas originally posted by ArchonMal in his Reddit post [Rune Upgrading](https://old.reddit.com/r/summonerswar/comments/dm4vow/rune_upgrading/) His [flowchart](https://i.imgur.com/QX3o3of.png) will also be helpful.
 
 ### gem grind sheet
+
 
 ## Manage Settings
 4. Load initial default settings into the database
