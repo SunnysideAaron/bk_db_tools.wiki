@@ -8,7 +8,7 @@
 * [Unit Combat Speeds](#Unit-Combat-Speeds) **
 * [Tier Lists](#Tier-Lists) ***
 * [Artifact Management](#Artifact-Management) **
-
+* [Credits](#Credits) **
 
 ## Getting Started
 1. [[Install BKsDBTools|Installation]]
@@ -114,3 +114,4 @@ s_artifacts.xlsx and s_tier_lists.xlsx work in a similar manner. For further inf
 
 ## Artifact Management
 
+## Credits
