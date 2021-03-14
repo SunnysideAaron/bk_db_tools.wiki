@@ -81,7 +81,7 @@ The quality sheet is written around the ideas originally posted on Reddit "[Rune
 
 ### gem grind sheet
 Helps you find which runes to gem and grind. 
-1. Set your "Minimum Value To Keep"s at the top of the sheet. These values control which cells get highlighted below. The charts from [summonerswar.fandom.com](https://summonerswar.fandom.com/) can help you pick appropriate values. [Grindstone](https://summonerswar.fandom.com/wiki/Grindstone) and [Gems](https://summonerswar.fandom.com/wiki/Enchanted_Gem)
+1. Set your "Minimum Value To Keep"s at the top of the sheet. These values control which cells get highlighted below. The charts from [summonerswar.fandom.com](https://summonerswar.fandom.com/) can help you pick appropriate values. [Grindstone](https://summonerswar.fandom.com/wiki/Grindstone) and [Gems](https://summonerswar.fandom.com/wiki/Enchanted_Gem).
 2. Any grindable sub effects that have no grinds are highlighted in red.
 3. Any sub effect's grind that doesn't meet your "Minimum Value To Keep" is highlighted in yellow. Consider regrinding these.
 4. Any sub effect's base value that doesn't meet your Gem "Minimum Value To Keep" is highlighted in yellow. This may be the effect to gem over. Or if already gemmed consider re-gemming.
