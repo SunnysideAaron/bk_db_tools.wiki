@@ -126,7 +126,7 @@ A handy chart that highlights attack bar % at different speeds for different tic
 A simple calculator for working backwards from combat speed.
 
 ## Unit Combat Speeds
-Will help speed tune your entire unit box. It is based on the premise that you will usually want to speed tune in the following order: Absolute max speed (Triton, Triana, etc.) > Atk Bar Boosters > Buffers > Strippers > Debuffers > Damage Dealers. Of course every unit, build, and team is unique. Use your own strategy and judgement.
+Will help speed tune your entire unit box. It is based on the premise that you will usually want to speed tune in the following order: Absolute max speed (Triton, Triana, etc.) > Atk Bar Boosters > Buffers > Strippers > Debuffers > Damage Dealers. Of course every unit, rune build, and team is unique. Use your own strategy and judgement.
 1. **Optional** Set your [Settings](#Manage-Settings) for your units. Don't forget to save the data to the database. In summoners_war_0_1_0/input/settings/s_other.xlsx. The s_player_unit sheet.  columns:
     - use_for_gwo
     - use_for_gwd
