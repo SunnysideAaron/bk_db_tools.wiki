@@ -3,7 +3,7 @@
 * [Raw SQL Reports](#Raw-SQL-Reports)
 * [Database Dump to Excel](#Database-Dump-to-Excel)
 * [Rune Management](#Rune-Management)
-* [Manage Settings](#Manage-Settings) **
+* [Manage Settings](#Manage-Settings)
 * [Speed Charts](#Speed-Charts) **
 * [Unit Combat Speeds](#Unit-Combat-Speeds) **
 * [Tier Lists](#Tier-Lists) ***
