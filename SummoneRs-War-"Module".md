@@ -70,7 +70,7 @@ The inventory sheet is self explanatory. A quick little calculator can help you 
 The quality sheet is written around the ideas originally posted on Reddit "[Rune Upgrading](https://old.reddit.com/r/summonerswar/comments/dm4vow/rune_upgrading/)" by ArchonMal. His [flowchart](https://i.imgur.com/QX3o3of.png) will also be helpful.
 
 1. Set your qualifiers at the top of the sheet. 
-    - Efficiency has also been added as an additional qualifier.
+    - Efficiency has been added as an additional qualifier.
     - The qualifiers are _why_ you are keeping a rune. Any that don't meet at least 1 qualifier is trash.
 2. The default sort order is by Efficiency. Improve runes from the top. Delete runes from the bottom.
 3. When your inventory is too full, set your qualifiers higher. Then, delete more runes from the bottom of the list.
