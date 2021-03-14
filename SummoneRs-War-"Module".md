@@ -61,6 +61,15 @@ Use this workbook to help manage your rune collection.
 2. Run `python bks_db_tools.py --script output/xlsx_reports/rune_management.py` to populate with your runes
 3. Open `\summoners_war_0_1_0\output\xlsx_reports\rune_management.xlsx`
 
+3 Sheets are included. [inventory](#inventory-sheet), [quality](#quality-sheet), and [gem_grind](#gem-grind-sheet)
+
+### inventory sheet
+The inventory sheet is self explanatory. A quick little calculator can help you determine how many runes per slot, set or set and slot. The other boxes will show you what kinds of runes you are using and and where to either delete extras or focus on rolling more.
+
+### quality sheet
+
+### gem_grind sheet
+
 ## Manage Settings
 4. Load initial default settings into the database
     - `fs`
