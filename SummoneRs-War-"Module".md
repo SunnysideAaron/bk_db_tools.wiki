@@ -55,6 +55,11 @@ If you aren't comfortable working with python / sql you can dump tables and view
 [[Reference Guide: xlsx-Dump|Reference-Guide#xlsx-Dump]]
 
 ## Rune Management
+Use this workbook to help manage your rune collection.
+
+1. After updating your SWEX data
+2. Run `python bks_db_tools.py --script output/xlsx_reports/rune_management.py` to populate with your runes
+3. Open `\summoners_war_0_1_0\output\xlsx_reports\rune_management.xlsx`
 
 ## Manage Settings
 4. Load initial default settings into the database
