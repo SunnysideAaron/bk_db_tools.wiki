@@ -199,7 +199,7 @@ There are three different artifact tier lists. They are set by managing \summone
     - Tries to determine how useful a sub effect might be for a particular unit.
     - This is listed on the "artifact management: units for an artifact" page next to the sub effects efficiency
 
-The original s_artifact_pri_unit and s_artifact_sub_unit data came from a spreadsheet I found on reddit. For the life of me I can't find it again. The name of the file was SW Artifacts v2.0.xlsm if anyone can find the source please let me know.
+The original s_artifact_pri_unit and s_artifact_sub_unit data came from a spreadsheet I found on reddit. For the life of me I can't find it again. The name of the file was "SW Artifacts v2.0.xlsm" if anyone can find the source please let me know.
 
 ## Credits
 The SummoneRs War "Module" is a labor of love. It was a lot of work in it's own right, but builds heavily on the work of others. Please support them in any appropriate way.
