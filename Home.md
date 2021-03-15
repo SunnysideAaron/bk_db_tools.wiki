@@ -7,6 +7,8 @@ BKsDBTools is not meant to replace more robust or complete options. Some ideas o
 * Getting raw data to spreadsheet power users
 * If you don't have time (or desire) to create a more robust application for your users.
 
+[Download](https://github.com/SunnysideAaron/BKsDBTools/releases)
+
 [[Installation|Installation]]
 
 [[How-to guides|How-to guides]]
