@@ -145,6 +145,11 @@ Will help speed tune your entire unit box. It is based on the premise that you w
     - \summoners_war_0_1_0\output\xlsx_reports\unit_combat_speeds.xlsx
 
 ## Tier Lists
+Have you ever wanted to compare a tier list against your own unit box? A couple of tier lists have already been added. 
+- [Guild PVP Tier List! by Xennial Gaming](https://www.youtube.com/watch?app=desktop&v=j8pk-kRZ21k)
+- [RTA TIERLIST! Season 16 by Seiishizo](https://www.youtube.com/watch?v=HZ2P_oOrXHk)
+
+Run `python bks_db_tools.py --executesql output/sql/tier_list_monster_box.sql`
 
 ## Artifact Management
 
