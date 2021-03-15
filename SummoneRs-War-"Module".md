@@ -149,7 +149,21 @@ Have you ever wanted to compare a tier list against your own unit box? A couple 
 - [Guild PVP Tier List! by Xennial Gaming](https://www.youtube.com/watch?app=desktop&v=j8pk-kRZ21k)
 - [RTA TIERLIST! Season 16 by Seiishizo](https://www.youtube.com/watch?v=HZ2P_oOrXHk)
 
-Run `python bks_db_tools.py --executesql output/sql/tier_list_monster_box.sql`
+Run `python bks_db_tools.py --executesql output/sql/tier_list_monster_box.sql` to generate a report.
+
+Adding new tier lists is easy and works similar to other [Settings](#Manage-Settings).
+1. In `\summoners_war_0_1_0\input\settings\s_tier_list.xlsx`
+    - Set up the the new tier list on sheets: s_tier_list, s_tier_list_content, and s_tier_list_ranks.
+    - Set the load_units column to 1 in s_tier_list.
+2. Save the spreadsheet and load into the database.
+    - `python bks_db_tools.py --importxlsx input/settings/s_tier_list.xlsx`
+3. Close the s_tier_list.xlsx workbook.
+4. Load units into the workbook for the new tier list.
+    - `python bks_db_tools.py --script input/settings/s_tier_list.py`
+5. In s_tier_list.xlsx edit the s_tier_list_units sheet as appropriate for the list.
+6. Turn off load_units column in s_tier_list.
+7. Save your data back to the database.
+    - `python bks_db_tools.py --importxlsx input/settings/s_tier_list.xlsx`
 
 ## Artifact Management
 
