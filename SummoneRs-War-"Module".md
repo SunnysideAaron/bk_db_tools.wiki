@@ -7,7 +7,7 @@
 * [Speed Charts](#Speed-Charts)
 * [Unit Combat Speeds](#Unit-Combat-Speeds)
 * [Tier Lists](#Tier-Lists)
-* [Artifact Management](#Artifact-Management) **
+* [Artifact Management](#Artifact-Management)
 * [Credits](#Credits)
 
 ## Getting Started
