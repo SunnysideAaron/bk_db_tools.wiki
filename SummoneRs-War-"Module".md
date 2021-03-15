@@ -194,7 +194,7 @@ There are three different artifact tier lists. They are set by managing \summone
 - s_artifact_pri_unit
     - Tries to determine how useful a primary effect (ATK, HP, DEF) might be for a unit. Again this is very broad. Use your own judgement.
     - This is listed on the "artifact management: units for an artifact" page next to the primary effect.
-    - compare this to the skill formulas to determine usefulness. Again, Every build is different.
+    - compare this to the skills and formulas to determine usefulness. Again, Every build is different.
 - s_artifact_sub_unit
     - Tries to determine how useful a sub effect might be for a particular unit.
     - This is listed on the "artifact management: units for an artifact" page next to the sub effects efficiency
