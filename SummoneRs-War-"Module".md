@@ -166,6 +166,15 @@ Adding new tier lists is easy and works similar to other [Settings](#Manage-Sett
     - `python bks_db_tools.py --importxlsx input/settings/s_tier_list.xlsx`
 
 ## Artifact Management
+The artifact management tool is built around an idea. It is easier to find the right monster for a given artifact than it is to find the right artifact for a monster. I first got this idea from [Xennial Gaming](https://www.youtube.com/channel/UCRQroT_bbEmWhFI3_JVI7OQ) (Sorry I don't recall which exact video).
+
+The artifact management tool is a little different than the other tools because it's built as some web pages instead of spreadsheets.
+
+1. Set the priorities of your units. [Manage Settings](#Manage-Settings)
+2. Launch the web server
+    - `python bks_db_tools.py -s website/server.py`
+3. [http://localhost:8080/artifact_filter](http://localhost:8080/artifact_filter)
+4. 
 
 ## Credits
 The SummoneRs War "Module" is a labor of love. It was a lot of work in it's own right, but builds heavily on the work of others. Please support them in any appropriate way.
