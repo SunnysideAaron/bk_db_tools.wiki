@@ -174,7 +174,30 @@ The artifact management tool is a little different than the other tools because 
 2. Launch the web server
     - `python bks_db_tools.py -s website/server.py`
 3. [http://localhost:8080/artifact_filter](http://localhost:8080/artifact_filter)
-4. 
+4. Use the filters to narrow down the list of artifacts or just click the "list" button for all
+5. The "artifact management: list" page shows your artifacts sorted by the highest efficiency of it's sub effects. The sub effects of each artifact is also sorted by the sub effects efficiency.
+6. Click "find units" for any artifact.
+7. The "artifact management: units for an artifact" page:
+    - lists all your units > 35 that can equip the artifact. 
+    - Sorted by power-up level then unit priority. Priority is a sum of all the use_for_x columns in s_player_unit in s_other.xlsx
+    - Skill formulas and descriptions are listed for each unit.
+    - The artifact on the left is the one you are trying to find a placement for.
+    - The artifact on the right is the currently equipped artifact.
+8. Work down the list of units until you find a unit the artifact is an upgrade for.
+
+There are three different artifact tier lists. They are set by managing \summoners_war_0_1_0\input\settings\s_artifacts.xlsx. Similar to [Manage Settings](#Manage-Settings) and [Tier Lists](#Tier-Lists). A first pass has been attempted but they are sometimes incomplete or need work and should be adjusted per the users taste.
+
+- s_artifact_sub
+    - Tries to determine generally which sub effects are more useful than others. Of course each unit build is unique. Use your own judgment.
+    - This is what is listed on the "artifact management: list" page
+    - Originally from a video by [Seiishizo](https://www.youtube.com/channel/UCU1mNoQ2Uy3xH2r8du_-Gvg). The video is from from when artifacts first came out. Perhaps should be updated now that we've had some time to use them. By the way Seiishizo has a great [playlist all about artifacts](https://www.youtube.com/playlist?list=PLxl7iip-h8FGcjAUryw-VV5EFTaqqYf7H). You should check it out.
+- s_artifact_pri_unit
+    - Tries to determine how useful a primary effect (ATK, HP, DEF) might be for a unit. Again this is very broad. Use your own judgement.
+    - This is listed on the "artifact management: units for an artifact" page next to the primary effect.
+    - compare this to the skill formulas to determine usefulness. Again, Every build is different.
+- s_artifact_sub_unit
+    - Tries to determine how useful a sub effect might be for a particular unit.
+    - This is listed on the "artifact management: units for an artifact" page next to the sub effects efficiency
 
 ## Credits
 The SummoneRs War "Module" is a labor of love. It was a lot of work in it's own right, but builds heavily on the work of others. Please support them in any appropriate way.
