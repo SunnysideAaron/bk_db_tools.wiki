@@ -8,7 +8,7 @@
 * [Unit Combat Speeds](#Unit-Combat-Speeds)
 * [Tier Lists](#Tier-Lists)
 * [Artifact Management](#Artifact-Management) **
-* [Credits](#Credits) **
+* [Credits](#Credits)
 
 ## Getting Started
 1. [[Install BKsDBTools|Installation]]
