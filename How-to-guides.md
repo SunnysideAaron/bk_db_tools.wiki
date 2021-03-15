@@ -1,0 +1,1 @@
+I'd like to write some how to guides on basics like setting up a new "module" and writing new reports. The code is still in flux at the moment. I'm going to let the dust settle before documenting more. For now use the 
