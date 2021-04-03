@@ -11,36 +11,36 @@
 * [Credits](#Credits)
 
 ## Getting Started
-1. [[Install BKsDBTools|Installation]]
+1. [[Install bk_db_tools|Installation]]
 2. Load lookup tables into the database.
-    - `python bks_db_tools.py --importcsv input/csv/lookup_tables`
+    - `python bk_db_tools.py --importcsv input/csv/lookup_tables`
 3. Load other sql scripts into the database.
-    - `python bks_db_tools.py --executesql input/sql`
+    - `python bk_db_tools.py --executesql input/sql`
 4. Load [SWARFARM](https://swarfarm.com/) data into the database.
-    - `python bks_db_tools.py --script input/import_swarfarm.py`
+    - `python bk_db_tools.py --script input/import_swarfarm.py`
     - Repeat this step when ever SummoneRs War changes units. etc. After [SWARFARM](https://swarfarm.com/) has been updated.
 5. Load user settings tables into the database
-    - `python bks_db_tools.py --importxlsx input/settings/s_artifact.xlsx`
+    - `python bk_db_tools.py --importxlsx input/settings/s_artifact.xlsx`
         - This one has a lot of data and takes awhile. Be patient.
-    - `python bks_db_tools.py --importxlsx input/settings/s_other.xlsx`
-    - `python bks_db_tools.py --importxlsx input/settings/s_tier_list.xlsx`
+    - `python bk_db_tools.py --importxlsx input/settings/s_other.xlsx`
+    - `python bk_db_tools.py --importxlsx input/settings/s_tier_list.xlsx`
 5. Load your [SWEX](https://github.com/Xzandro/sw-exporter) data into the database
     1. There are several different ways to get this file. Here are guides that you might find helpful:
         - [Reddit post about using BlueStacks to get SWEX](https://www.reddit.com/r/summonerswar/comments/lsiyr5/update_to_using_swex_with_bluestacks_to_get_json/)
             - [Update to BlueStacks post](https://www.reddit.com/r/summonerswar/comments/lsiyr5/update_to_using_swex_with_bluestacks_to_get_json/)
         - [Reddit post about SWEX](https://www.reddit.com/r/summonerswar/comments/cxwkav/summoners_war_exporter_swex_everything_you_need/)
         - [Seiishizo's guide to using NoxPlayer to get SWEX](https://www.youtube.com/watch?v=ATxsIAgQCj4&t=350s)
-    2. Place your SWEX file into the `BKsDBTools\summoners_war_0_1_0\input` directory
-    3. `python bks_db_tools.py --script input/import_swex.py`
+    2. Place your SWEX file into the `bk_db_tools-[version]\summoners_war_0_1_0\input` directory
+    3. `python bk_db_tools.py --script input/import_swex.py`
     4. Repeat this step when ever you want updated SWEX data.
 6. You should now have a database with all kinds of wonderful data to play with! Different reports / functions are explained below. Perhaps start with [Raw SQL Reports](#Raw-SQL-Reports)
 
 ## Raw SQL Reports
 The fastest way to get custom data pulls out of the database. Write a sql query, run a command, then get a spreadsheet file. 
 
-* `python bks_db_tools.py --executesql output/sql/broken_sets.sql`
+* `python bk_db_tools.py --executesql output/sql/broken_sets.sql`
     - Run 1 report.
-* `python bks_db_tools.py --executesql output/sql/`
+* `python bk_db_tools.py --executesql output/sql/`
     - Run all reports. Wait till you've set your initial [settings](#Manage-Settings) to run this.
 
 Don't worry if you don't know how to write sql. Several have already been written:
@@ -63,7 +63,7 @@ If you aren't comfortable working with python / sql you can dump tables and view
 Use this workbook to help manage your rune collection.
 
 1. After updating your SWEX data
-2. Run `python bks_db_tools.py --script output/xlsx_reports/rune_management.py` to populate with your runes
+2. Run `python bk_db_tools.py --script output/xlsx_reports/rune_management.py` to populate with your runes
 3. Open `\summoners_war_0_1_0\output\xlsx_reports\rune_management.xlsx`
 
 Three Sheets are included: [inventory](#inventory-sheet), [quality](#quality-sheet), and [gem grind](#gem-grind-sheet)
@@ -94,15 +94,15 @@ Helps you find which runes to gem and grind.
 6. Like the quality sheet, runes are sorted by efficiency. Improve from the top and work your way down.
 
 ## Manage Settings
-1. IF you haven't already created the user settings tables do so now. `python bks_db_tools.py --importxlsx input/settings/s_other.xlsx`
+1. IF you haven't already created the user settings tables do so now. `python bk_db_tools.py --importxlsx input/settings/s_other.xlsx`
 2. Populate your own units into the .xlsx file.
-    - `python bks_db_tools.py --script input/settings/s_other.py`
+    - `python bk_db_tools.py --script input/settings/s_other.py`
     - rerun this command any time you build new units. Any unit over 35 is automatically pulled in.
 3. Edit summoners_war_0_1_0/input/settings/s_other.xlsx
     - On the s_player_unit sheet enter any numeric values for the "use_for_XXXX" columns. Use higher values if you want to add a higher priority. Or just use 1 for everything is fine as well.
     - The user_unit_priority column of the s_content sheet can be ignored. It's a left over from a previous version of unit priority no longer used. The s_content table is still used. 
 4. Save your settings to the database.
-    - `python bks_db_tools.py --importxlsx input/settings/s_other.xlsx`
+    - `python bk_db_tools.py --importxlsx input/settings/s_other.xlsx`
 
 s_artifacts.xlsx and s_tier_lists.xlsx work in a similar manner. For further information see [Artifact Management](#Artifact-Management) and [Tier Lists](#Tier-Lists)
 
@@ -138,7 +138,7 @@ Will help speed tune your entire unit box. It is based on the premise that you w
     - spd_tune_debuff
     - spd_tune_dmg
 2. Update unit_combat_speeds with your units and settings
-    - `python bks_db_tools.py --script output/xlsx_reports/unit_combat_speeds.py`
+    - `python bk_db_tools.py --script output/xlsx_reports/unit_combat_speeds.py`
     - Pulls in all monsters > 35. 
     - Default sort is base_spd + rune_spd. You might notice it's not sorted 100% by combat speed. 
 3. Open the spreadsheet
@@ -149,21 +149,21 @@ Have you ever wanted to compare a tier list against your own unit box? A couple 
 - [Guild PVP Tier List! by Xennial Gaming](https://www.youtube.com/watch?app=desktop&v=j8pk-kRZ21k)
 - [RTA TIERLIST! Season 16 by Seiishizo](https://www.youtube.com/watch?v=HZ2P_oOrXHk)
 
-Run `python bks_db_tools.py --executesql output/sql/tier_list_monster_box.sql` to generate a report.
+Run `python bk_db_tools.py --executesql output/sql/tier_list_monster_box.sql` to generate a report.
 
 Adding new tier lists is easy and works similar to other [Settings](#Manage-Settings).
 1. In `\summoners_war_0_1_0\input\settings\s_tier_list.xlsx`
     - Set up the the new tier list on sheets: s_tier_list, s_tier_list_content, and s_tier_list_ranks.
     - Set the load_units column to 1 in s_tier_list.
 2. Save the spreadsheet and load into the database.
-    - `python bks_db_tools.py --importxlsx input/settings/s_tier_list.xlsx`
+    - `python bk_db_tools.py --importxlsx input/settings/s_tier_list.xlsx`
 3. Close the s_tier_list.xlsx workbook.
 4. Load units into the workbook for the new tier list.
-    - `python bks_db_tools.py --script input/settings/s_tier_list.py`
+    - `python bk_db_tools.py --script input/settings/s_tier_list.py`
 5. In s_tier_list.xlsx edit the s_tier_list_units sheet as appropriate for the list.
 6. Turn off load_units column in s_tier_list.
 7. Save your data back to the database.
-    - `python bks_db_tools.py --importxlsx input/settings/s_tier_list.xlsx`
+    - `python bk_db_tools.py --importxlsx input/settings/s_tier_list.xlsx`
 
 ## Artifact Management
 The artifact management tool is built around an idea. It is easier to find the right monster for a given artifact than it is to find the right artifact for a monster. I first got this idea from [Xennial Gaming](https://www.youtube.com/channel/UCRQroT_bbEmWhFI3_JVI7OQ) (Sorry I don't recall which exact video).
@@ -172,7 +172,7 @@ The artifact management tool is a little different than the other tools because 
 
 1. Set the priorities of your units. [Manage Settings](#Manage-Settings)
 2. Launch the web server
-    - `python bks_db_tools.py -s website/server.py`
+    - `python bk_db_tools.py -s website/server.py`
 3. [http://localhost:8080/artifact_filter](http://localhost:8080/artifact_filter)
 4. Use the filters to narrow down the list of artifacts or just click the "list" button for all
 5. The "artifact management: list" page shows your artifacts sorted by the highest efficiency of it's sub effects. The sub effects of each artifact is also sorted by the sub effects efficiency.
