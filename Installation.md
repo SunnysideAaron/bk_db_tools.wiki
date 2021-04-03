@@ -12,7 +12,7 @@
         - optional, may be used as a website framework.
 4. In your command prompt navigate to the directory you installed bk_db_tools
 5. Verify installation.
-    - Run command: ````C:\path\to\bk_db_tools-[version]>python bks_db_tools.py --help````
+    - Run command: ````C:\path\to\bk_db_tools-[version]>python bk_db_tools.py --help````
 
 ## Additional Tools
 1. A spreadsheet tool is required. Some options:
