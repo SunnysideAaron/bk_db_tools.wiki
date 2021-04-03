@@ -60,9 +60,9 @@ Would execute the equivalent sql:
 
 Example calls:
  
-`python bks_db_tools.py --importcsv input/csv/lookup_tables`
+`python bk_db_tools.py --importcsv input/csv/lookup_tables`
 
-`python bks_db_tools.py --importcsv input/csv/lookup_tables/lt_star.csv`
+`python bk_db_tools.py --importcsv input/csv/lookup_tables/lt_star.csv`
 
 ## Export sql to xlsx
 This is old and waiting to be removed. Use [sql File Execution](#sql-File-Execution) instead
@@ -72,18 +72,18 @@ Loads a python file/class and calls the run_script() method. Useful to reuse cod
 
 Example call:
  
-`python bks_db_tools.py --script input/swex/import_swex.py`
+`python bk_db_tools.py --script input/swex/import_swex.py`
 
 ## sql File Execution
 loads a .sql file and runs the statements on the database. End statements with ";" to include multiple statements in the same file. SELECT statements export results to a xlsx (default) or csv file.
 
 Example calls:
  
-`python bks_db_tools.py --executesql input/sql/bdt_unit_priority.sql`
+`python bk_db_tools.py --executesql input/sql/bdt_unit_priority.sql`
 
-`python bks_db_tools.py --executesql output/sql/broken_sets.sql`
+`python bk_db_tools.py --executesql output/sql/broken_sets.sql`
 
-`python bks_db_tools.py --executesql output/sql/broken_sets.sql csv`
+`python bk_db_tools.py --executesql output/sql/broken_sets.sql csv`
 
 ## xlsx Importer
 Works very similar to the [csv Importer](#csv-Importer) except:
@@ -94,7 +94,7 @@ Works very similar to the [csv Importer](#csv-Importer) except:
 
 Example call:
  
-`python bks_db_tools.py --importxlsx input/settings_other.xlsx`
+`python bk_db_tools.py --importxlsx input/settings_other.xlsx`
 
 ## xlsx Data Replace
 A special script that replaces data in specific cells of a .xlsx file of the same name. Useful to create workbooks with formulas formating etc and overwrite the data from the database as needed. **[Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)**
@@ -127,20 +127,20 @@ example file:
 
 Example call:
  
-`python bks_db_tools.py -s output/xlsx_reports/rune_management.py`
+`python bk_db_tools.py -s output/xlsx_reports/rune_management.py`
 
 ## xlsx Dump
 Dumps tables and views data out to a data dump xlsx file as separate sheets. Useful if users just want all the data in spreadsheet form. It's not recommended that users edit the dump file directly. They can reference it from their own sheets. Or copy the data manually. **[Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)**
 
 Example calls:
  
-`python bks_db_tools.py --xlsxdump lt_unit_style`
+`python bk_db_tools.py --xlsxdump lt_unit_style`
 * Dumps the lt_unit_style table.
 
-`python bks_db_tools.py --xlsxdump lt_%`
+`python bk_db_tools.py --xlsxdump lt_%`
 * Dumps all tables and views that start with "lt_".
 
-`python bks_db_tools.py --xlsxdump %`
+`python bk_db_tools.py --xlsxdump %`
 * Dumps all tables and views.
 
 ## Additional Tools / Examples
