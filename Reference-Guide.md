@@ -12,7 +12,7 @@
   * [Creating a web page](#Creating-a-web-page)  
 * [Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)
 
-**Note:** The SummoneRs War "module" is included and can provide examples on how to to use BKsDBTools.
+**Note:** The SummoneRs War "module" is included and can provide examples on how to to use bk_db_tools.
 
 ## csv Importer
 Imports a directory of .csv files (or file) into the database as tables. 
@@ -68,7 +68,7 @@ Example calls:
 This is old and waiting to be removed. Use [sql File Execution](#sql-File-Execution) instead
 
 ## Script Execution
-Loads a python file/class and calls the run_script() method. Useful to reuse code / connections already included with BKsDBTools.
+Loads a python file/class and calls the run_script() method. Useful to reuse code / connections already included with bk_db_tools.
 
 Example call:
  
@@ -151,7 +151,7 @@ Example file: summoners_war_0_1_0/input/swex/import_swarfarm.py
 Example file: summoners_war_0_1_0/input/swex/import_swex.py
 
 ### Creating a web page
-Creating websites are at the moment outside the scope of BKsDBTools. Occasionally spreadsheets just might not be the right tool for the job. See (FILL IN LINK WHEN CREATED) as an example of creating a very basic site using [Bottle](https://bottlepy.org/docs/dev/).
+Creating websites are at the moment outside the scope of bk_db_tools. Occasionally spreadsheets just might not be the right tool for the job. See (FILL IN LINK WHEN CREATED) as an example of creating a very basic site using [Bottle](https://bottlepy.org/docs/dev/).
 
 ## Warning about openpyxl limitations
 Unfortunately openpyxl does not support all the features of a typical Excel file. Unsupported features get removed from the file when openpyxl writes the file. Known things that will be removed include buttons and data validation (drop down lists). There are probably other things so be careful when making complex sheets. Save and test often.
