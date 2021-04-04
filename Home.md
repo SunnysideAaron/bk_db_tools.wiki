@@ -19,6 +19,8 @@ bk_db_tools is not meant to replace more robust or complete options. Some ideas 
 
 # Modules
 ## SummoneRs War
+[[Installation|SummoneRs War: Installation]]
+
 [[SummoneRs War "Module"|SummoneRs War "Module"]]
 
 
