@@ -4,6 +4,7 @@
 - Added synergy reports
 - Added swex_unit_list.unit_master_id to swex_unit_list.com2us_id
 - spd buff changed to .33
+- SummoneRs War module moved to it's own repo
 
 
 2021-03-15 version: 0.1.0
