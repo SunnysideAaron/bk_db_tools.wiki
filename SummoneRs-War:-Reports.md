@@ -12,7 +12,7 @@ The fastest way to get custom data pulls out of the database. Write a sql query,
 * `python bk_db_tools.py --executesql output/sql/broken_sets.sql`
     - Run 1 report.
 * `python bk_db_tools.py --executesql output/sql/`
-    - Run all reports. Wait till you've set your initial [settings](#Manage-Settings) to run this.
+    - Run all reports. Wait till you've set your initial [[settings|SummoneRs War: Settings]] to run this.
 
 Don't worry if you don't know how to write sql. Several have already been written:
 * broken_sets.sql
