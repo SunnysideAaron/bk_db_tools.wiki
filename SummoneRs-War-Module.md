@@ -1,5 +1,3 @@
-[Download](https://github.com/SunnysideAaron/bkdt_summoners_war/releases)
-
 [[Installation|SummoneRs War: Installation]]
 
 [[Imports|SummoneRs War: Imports]]
