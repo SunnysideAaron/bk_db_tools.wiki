@@ -21,11 +21,15 @@ bk_db_tools is not meant to replace more robust or complete options. Some ideas 
 ## SummoneRs War
 [[Getting Started|SummoneRs War: Getting Started]]
 
+[[Imports|SummoneRs War: Imports]]
 
-[[Credits|SummoneRs War: Credits]]
+[[Settings|SummoneRs War: Settings]]
+
+[[Reports|SummoneRs War: Reports]]
+
+[[Database Dump to Excel|SummoneRs War: Database Dump to Excel]]
 
 [[SummoneRs War "Module"|SummoneRs War "Module"]]
-
 
 ### Sources
 The SummoneRs War module is a labor of love. It was a lot of work in it's own right, but builds heavily on the work of others. They are not affiliated with this project but please support them in any appropriate way.
