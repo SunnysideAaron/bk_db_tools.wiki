@@ -81,7 +81,7 @@ A simple calculator for working backwards from combat speed.
 
 ## Unit Combat Speeds
 Will help speed tune your entire unit box. It is based on the premise that you will usually want to speed tune in the following order: Absolute max speed (Triton, Triana, etc.) > Atk Bar Boosters > Buffers > Strippers > Debuffers > Damage Dealers. Of course every unit, rune build, and team is unique. Use your own strategy and judgement.
-1. **Optional** Set your [Settings](#Manage-Settings) for your units. Don't forget to save the data to the database. In summoners_war_0_1_0/input/settings/s_other.xlsx. The s_player_unit sheet.  columns:
+1. **Optional** Set your [[settings|SummoneRs War: Settings]] for your units. Don't forget to save the data to the database. In summoners_war_0_1_0/input/settings/s_other.xlsx. The s_player_unit sheet.  columns:
     - use_for_gwo
     - use_for_gwd
     - use_for_rta
@@ -105,7 +105,7 @@ Have you ever wanted to compare a tier list against your own unit box? A couple 
 
 Run `python bk_db_tools.py --executesql output/sql/tier_list_monster_box.sql` to generate a report.
 
-Adding new tier lists is easy and works similar to other [Settings](#Manage-Settings).
+Adding new tier lists is easy and works similar to other [[settings|SummoneRs War: Settings]].
 1. In `\summoners_war_0_1_0\input\settings\s_tier_list.xlsx`
     - Set up the the new tier list on sheets: s_tier_list, s_tier_list_content, and s_tier_list_ranks.
     - Set the load_units column to 1 in s_tier_list.
@@ -124,7 +124,7 @@ The artifact management tool is built around an idea. It is easier to find the r
 
 The artifact management tool is a little different than the other tools because it's built as some web pages instead of spreadsheets.
 
-1. Set the priorities of your units. [Manage Settings](#Manage-Settings)
+1. Set the priorities of your units. [[settings|SummoneRs War: Settings]]
 2. Launch the web server
     - `python bk_db_tools.py -s website/server.py`
 3. [http://localhost:8080/artifact_filter](http://localhost:8080/artifact_filter)
@@ -139,7 +139,7 @@ The artifact management tool is a little different than the other tools because 
     - The artifact on the right is the currently equipped artifact.
 8. Work down the list of units until you find a unit the artifact is an upgrade for.
 
-There are three different artifact tier lists. They are set by managing \summoners_war_0_1_0\input\settings\s_artifacts.xlsx. Similar to [Manage Settings](#Manage-Settings) and [Tier Lists](#Tier-Lists). A first pass has been attempted but they are sometimes incomplete or need work and should be adjusted per the users taste.
+There are three different artifact tier lists. They are set by managing \summoners_war_0_1_0\input\settings\s_artifacts.xlsx. Similar to [[settings|SummoneRs War: Settings]] and [Tier Lists](#Tier-Lists). A first pass has been attempted but they are sometimes incomplete or need work and should be adjusted per the users taste.
 
 - s_artifact_sub
     - Tries to determine generally which sub effects are more useful than others. Of course each unit build is unique. Use your own judgment.
