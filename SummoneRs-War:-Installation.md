@@ -10,7 +10,7 @@
     2. Place your SWEX file into the `bk_db_tools-[version]\bkdt_summoners_war\input` directory
     3. `python bk_db_tools.py --script input/import_swex.py`
     4. Repeat this step when ever you want updated SWEX data.
-4. You should now have a database with all kinds of wonderful data to play with! Different reports / functions are available. Perhaps start with [Raw SQL Reports](#Raw-SQL-Reports)
+4. You should now have a database with all kinds of wonderful data to play with! Different reports / functions are available. Perhaps start with [[Raw SQL Reports|SummoneRs-War:-Reports#raw-sql-reports]]
 
 
 
