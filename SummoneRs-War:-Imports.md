@@ -17,10 +17,4 @@ These should be covered by the installation. Repeat any of these as needed to up
 - `python bk_db_tools.py --importxlsx input/settings/s_tier_list.xlsx`
 
 ## [SWEX](https://github.com/Xzandro/sw-exporter) data
-1. There are several different ways to get this file. Here are guides that you might find helpful:
-    - [Reddit post about using BlueStacks to get SWEX](https://www.reddit.com/r/summonerswar/comments/lsiyr5/update_to_using_swex_with_bluestacks_to_get_json/)
-        - [Update to BlueStacks post](https://www.reddit.com/r/summonerswar/comments/lsiyr5/update_to_using_swex_with_bluestacks_to_get_json/)
-    - [Reddit post about SWEX](https://www.reddit.com/r/summonerswar/comments/cxwkav/summoners_war_exporter_swex_everything_you_need/)
-    - [Seiishizo's guide to using NoxPlayer to get SWEX](https://www.youtube.com/watch?v=ATxsIAgQCj4&t=350s)
-2. Place your SWEX file into the `bk_db_tools-[version]\summoners_war_0_1_0\input` directory
-3. `python bk_db_tools.py --script input/import_swex.py`
+See [[Installation|SummoneRs-War:-Reports#Installation]] for how to update.
