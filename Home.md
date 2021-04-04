@@ -7,9 +7,9 @@ bk_db_tools is not meant to replace more robust or complete options. Some ideas 
 * Getting raw data to spreadsheet power users
 * If you don't have time (or desire) to create a more robust application for your users.
 
-[Download](https://github.com/SunnysideAaron/bk_db_tools/releases)
+[Download](https://github.com/SunnysideAaron/bk_db_tools/releases) For a specific module see them instead.
 
-[[Installation|Installation]]
+[[Installation|Installation]] For a specific module see them instead.
 
 [[How-to guides|How-to guides]]
 
