@@ -17,4 +17,4 @@ These should be covered by the installation. Repeat any of these as needed to up
 - `python bk_db_tools.py --importxlsx input/settings/s_tier_list.xlsx`
 
 ## [SWEX](https://github.com/Xzandro/sw-exporter) data
-See [[Installation|SummoneRs-War:-Reports#Installation]] for how to update.
+See [[Installation|SummoneRs-War:-Installation]] for how to update.
