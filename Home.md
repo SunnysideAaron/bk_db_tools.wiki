@@ -19,7 +19,9 @@ bk_db_tools is not meant to replace more robust or complete options. Some ideas 
 
 # Modules
 ## SummoneRs War
-[[Getting Started|SummoneRs War: Getting Started]]
+[Download](https://github.com/SunnysideAaron/bkdt_summoners_war/releases)
+
+[[Installation|SummoneRs War: Installation]]
 
 [[Imports|SummoneRs War: Imports]]
 
