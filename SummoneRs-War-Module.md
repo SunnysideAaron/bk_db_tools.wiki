@@ -10,8 +10,6 @@
 
 [[Database Dump to Excel|SummoneRs War: Database Dump to Excel]]
 
-[[SummoneRs War "Module"|SummoneRs War "Module"]]
-
 ### Sources
 The SummoneRs War module is a labor of love. It was a lot of work in it's own right, but builds heavily on the work of others. They are not affiliated with this project but please support them in any appropriate way.
 - [ArchonMal](https://old.reddit.com/user/ArchonMal)
