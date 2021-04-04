@@ -1,18 +1,11 @@
 ## Table of Contents  
-* [Getting Started](#Getting-Started)
 * [Raw SQL Reports](#Raw-SQL-Reports)
-* [Database Dump to Excel](#Database-Dump-to-Excel)
 * [Rune Management](#Rune-Management)
 * [Manage Settings](#Manage-Settings)
 * [Speed Charts](#Speed-Charts)
 * [Unit Combat Speeds](#Unit-Combat-Speeds)
 * [Tier Lists](#Tier-Lists)
 * [Artifact Management](#Artifact-Management)
-* [Credits](#Credits)
-
-
-
-
 
 ## Raw SQL Reports
 The fastest way to get custom data pulls out of the database. Write a sql query, run a command, then get a spreadsheet file. 
