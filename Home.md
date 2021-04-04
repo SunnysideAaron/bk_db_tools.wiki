@@ -28,7 +28,7 @@ bk_db_tools is not meant to replace more robust or complete options. Some ideas 
 
 
 ### Credits
-The SummoneRs War "Module" is a labor of love. It was a lot of work in it's own right, but builds heavily on the work of others. Please support them in any appropriate way.
+The SummoneRs War "Module" is a labor of love. It was a lot of work in it's own right, but builds heavily on the work of others. They are not affiliated with this project but please support them in any appropriate way.
 - [ArchonMal](https://old.reddit.com/user/ArchonMal)
 - [Seiishizo](https://www.youtube.com/channel/UCU1mNoQ2Uy3xH2r8du_-Gvg)
 - [SWARFARM](https://swarfarm.com/)
