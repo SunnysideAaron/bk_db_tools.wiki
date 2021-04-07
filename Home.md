@@ -15,6 +15,8 @@ bk_db_tools is not meant to replace more robust or complete options. Some ideas 
 
 [[Reference Guide|Reference Guide]]
 
+[[Development Notes]]
+
 [[Changelog|Changelog]]
 
 # Modules
