@@ -9,5 +9,9 @@ build distribution
 upload to testpypi
 `py -m twine upload --repository testpypi dist/*`
 
+
+https://ao.gl/how-to-package-a-python-app-pip-for-pypi/
+
+
 ## Other
 https://docs.python.org/3/tutorial/venv.html
