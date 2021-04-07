@@ -6,7 +6,8 @@ https://packaging.python.org/tutorials/packaging-projects/
 build distribution
 `py -m build`
 
-
+upload to testpypi
+`py -m twine upload --repository testpypi dist/*`
 
 ## Other
 https://docs.python.org/3/tutorial/venv.html
