@@ -1,6 +1,6 @@
 Some misc notes on how this was built. Since things change so fast...
 
-# Packaging
+## Packaging
 https://packaging.python.org/tutorials/packaging-projects/
 
 build distribution
@@ -8,5 +8,5 @@ build distribution
 
 
 
-
+## Other
 https://docs.python.org/3/tutorial/venv.html
