@@ -1,5 +1,12 @@
 Some misc notes on how this was built. Since things change so fast...
 
+## Releasing
+1. Update setup.cfg with latest version #
+2. Commit changes to develop
+1. Merge branches into develop
+2. Merge develop into main
+3. Create a github release with new tag
+
 ## Packaging
 https://packaging.python.org/tutorials/packaging-projects/
 
