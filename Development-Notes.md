@@ -8,7 +8,7 @@ Some misc notes on how this was built. Since things change so fast...
 5. Create a github release with new tag
 6. Package to pypi
     * build distribution `py -m build`
-    * upload to pypi `py -m twine upload --repository testpypi dist/*`
+    * upload to pypi `py -m twine upload dist/*`
     * Additional notes: https://packaging.python.org/tutorials/packaging-projects/
     * https://ao.gl/how-to-package-a-python-app-pip-for-pypi/
 
