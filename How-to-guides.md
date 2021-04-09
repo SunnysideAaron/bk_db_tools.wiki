@@ -1,2 +1,2 @@
 I'd like to write some how to guides on basics like setting up a new "module" and writing new reports. The code is still in flux at the moment. I'm going to let the dust settle before documenting more. For now use the [[Reference Guide|Reference Guide]]
-and [[SummoneRs War "Module"|SummoneRs War "Module"]] as an example.
+and [bk_sw_tools](https://github.com/SunnysideAaron/bk_sw_tools/wiki) as an example.
