@@ -1,5 +1,5 @@
 ## Table of Contents  
-* [csv_importer.py](#csv_importer.py)
+* [CsvImporter()](#CsvImporter())
 * [Export sql to xlsx](#Export-sql-to-xlsx)
 * [Script Execution](#Script-Execution)
 * [sql File Execution](#sql-File-Execution)
@@ -14,7 +14,7 @@
 
 **Note:** The [bk_sw_tools](https://github.com/SunnysideAaron/bk_sw_tools/wiki) project can provide examples on how to to use bk_db_tools.
 
-## csv_importer.py
+## CsvImporter()
 Imports a directory of .csv files (or file) into the database as tables. 
 * Each table's name will be the files name.
 * Each column name is the first row. 
