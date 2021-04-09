@@ -6,7 +6,7 @@
 * [XlsxImporter class](#XlsxImporter-class)
 * [Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)
 
-**Note:** The [bk_sw_tools](https://github.com/SunnysideAaron/bk_sw_tools/wiki) project can provide examples on how to to use bk_db_tools. Provides examples for some common problems:
+**Note:** The [bk_sw_tools](https://github.com/SunnysideAaron/bk_sw_tools/wiki) project can provide examples on how to to use bk_db_tools. In additional to these classes, also provides examples for some common problems:
   * Importing from an API
   * Importing a JSON File
   * Creating a web page  
@@ -79,4 +79,4 @@ Works very similar to the [CsvImporter class](#CsvImporter-class) except:
 ## Warning about openpyxl limitations
 Unfortunately openpyxl does not support all the features of a typical Excel file. Unsupported features get removed from the file when openpyxl writes the file. Known things that will be removed include buttons and data validation (drop down lists). There are probably other things so be careful when making complex sheets. Save and test often.
 
-This can be circumnavigated by writing to one file and referencing the write file in another file. See summoners_war_0_1_0\input settings_example_open_other_first.xlsx for an example.
+This can be circumnavigated by writing to one file and referencing the write file in another file.
