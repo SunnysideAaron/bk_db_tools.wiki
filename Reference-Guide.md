@@ -12,9 +12,9 @@
   * [Creating a web page](#Creating-a-web-page)  
 * [Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)
 
-**Note:** The SummoneRs War "module" is included and can provide examples on how to to use bk_db_tools.
+**Note:** The [bk_sw_tools](https://github.com/SunnysideAaron/bk_sw_tools/wiki) project can provide examples on how to to use bk_db_tools.
 
-## csv Importer
+## csv_importer.py
 Imports a directory of .csv files (or file) into the database as tables. 
 * Each table's name will be the files name.
 * Each column name is the first row. 
