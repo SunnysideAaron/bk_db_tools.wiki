@@ -1,8 +1,6 @@
 ## Table of Contents  
 * [CsvImporter class](#CsvImporter-class)
-* [Export sql to xlsx](#Export-sql-to-xlsx)
-* [Script Execution](#Script-Execution)
-* [sql File Execution](#sql-File-Execution)
+* [SqlFileExecuter class](#SqlFileExecuter_class)
 * [xlsx Importer](#xlsx-Importer)  
 * [xlsx Data Replace](#xlsx-Data-Replace) 
 * [xlsx Dump](#xlsx-Dump)
@@ -58,23 +56,9 @@ Would execute the equivalent sql:
     , 3.3
     );
 
-## Script Execution
-Loads a python file/class and calls the run_script() method. Useful to reuse code / connections already included with bk_db_tools.
-
-Example call:
- 
-`python bk_db_tools.py --script input/swex/import_swex.py`
-
-## sql File Execution
+## SqlFileExecuter class
 loads a .sql file and runs the statements on the database. End statements with ";" to include multiple statements in the same file. SELECT statements export results to a xlsx (default) or csv file.
 
-Example calls:
- 
-`python bk_db_tools.py --executesql input/sql/bdt_unit_priority.sql`
-
-`python bk_db_tools.py --executesql output/sql/broken_sets.sql`
-
-`python bk_db_tools.py --executesql output/sql/broken_sets.sql csv`
 
 ## xlsx Importer
 Works very similar to the [csv Importer](#csv-Importer) except:
