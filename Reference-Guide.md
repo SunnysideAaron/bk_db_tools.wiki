@@ -1,8 +1,12 @@
 ## Table of Contents  
 * [CsvImporter class](#CsvImporter-class)
-* [SqlFileExecuter class](#SqlFileExecuter_class)
-* [xlsx Importer](#xlsx-Importer)  
-* [xlsx Data Replace](#xlsx-Data-Replace) 
+* [SqlFileExecuter class](#SqlFileExecuter-class)
+* [XlsxDataReplace class](#XlsxDataReplace-class)
+* [XlsxExporter class](#XlsxExporter-class)
+* [XlsxImporter class](#XlsxImporter-class)
+
+
+
 * [xlsx Dump](#xlsx-Dump)
 * Additional Tools / Examples  
   * [Importing from an API](#Importing-from-an-API) 
@@ -59,23 +63,24 @@ Would execute the equivalent sql:
 ## SqlFileExecuter class
 loads a .sql file and runs the statements on the database. End statements with ";" to include multiple statements in the same file. SELECT statements export results to a xlsx (default) or csv file.
 
+## XlsxDataReplace class
+A special script that replaces data in specific cells of a .xlsx file of the same name. Useful to create workbooks with formulas formating etc and overwrite the data from the database as needed. **[Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)**
+* lastRow is optional. If excluded, any remaining cells in row with data is deleted before being overwritten.
+* lastColumn is optional. If excluded, columns deleted is determined by select statement.
+* multiple sheets can be updated from the same file.
 
-## xlsx Importer
-Works very similar to the [csv Importer](#csv-Importer) except:
+## XlsxExporter class
+
+## XlsxImporter class
+Works very similar to the [CsvImporter class](#CsvImporter-class) except:
 * works on .xlsx files
 * table names come from sheet names
 * sheets that end in "_ignore" are ignored and do not create a table.
 * columns that end in "_ignore" are ignored and do not create a table column.
 
-Example call:
- 
-`python bk_db_tools.py --importxlsx input/settings_other.xlsx`
+
 
 ## xlsx Data Replace
-A special script that replaces data in specific cells of a .xlsx file of the same name. Useful to create workbooks with formulas formating etc and overwrite the data from the database as needed. **[Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)**
-* lastRow is optional. If excluded, any remaining cells in row with data is deleted before being overwritten.
-* lastColumn is optional. If excluded, columns deleted is determined by select statement.
-* multiple sheets can be updated from the same file.
 
 example file:
 
