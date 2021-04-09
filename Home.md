@@ -18,6 +18,3 @@ bk_db_tools is not meant to replace more robust or complete options. Some ideas 
 [[Development Notes]]
 
 [[Changelog|Changelog]]
-
-# Modules
-[[SummoneRs War|SummoneRs War Module]]
