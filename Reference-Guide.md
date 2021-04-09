@@ -58,15 +58,6 @@ Would execute the equivalent sql:
     , 3.3
     );
 
-Example calls:
- 
-`python bk_db_tools.py --importcsv input/csv/lookup_tables`
-
-`python bk_db_tools.py --importcsv input/csv/lookup_tables/lt_star.csv`
-
-## Export sql to xlsx
-This is old and waiting to be removed. Use [sql File Execution](#sql-File-Execution) instead
-
 ## Script Execution
 Loads a python file/class and calls the run_script() method. Useful to reuse code / connections already included with bk_db_tools.
 
