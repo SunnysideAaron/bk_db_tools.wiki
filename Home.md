@@ -9,9 +9,9 @@ bk_db_tools is not meant to replace more robust or complete options. Some ideas 
 
 [[Installation|Installation]]
 
-[[How-to guides|How-to guides]]
-
 [[Reference Guide|Reference Guide]]
+
+[[How-to guides|How-to guides]]
 
 [[Development Notes]]
 
