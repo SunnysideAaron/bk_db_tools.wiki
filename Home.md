@@ -1,5 +1,12 @@
 # bk_db_tools (Bam Kaplam's Database Tools)
-The bk_db_tools library is a set of tools to very rapidly create a database solution. Primarily built around .xlsx (spreadsheets) and python. bk_db_tools is a hack! That said, it is one of **the fastest** ways to setup a _complete_ solution. Including _repeatable_ imports and exports, table creation, table pre population, data editing, and reporting.
+The bk_db_tools library is a set of tools to very rapidly create a database solution. 
+
+Built around:
+* a relational database (sqlite, possibly others.)
+* python
+* .xlsx files (spreadsheets)
+
+bk_db_tools is a hack! That said, it is one of **the fastest** ways to setup a _complete_ solution. Including _repeatable_ imports and exports, table creation, table pre population, data editing, and reporting.
 
 bk_db_tools is not meant to replace more robust or polished options. Some ideas of where it might be particularly useful:
 * Database prototyping
