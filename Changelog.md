@@ -1,3 +1,6 @@
+TBD version: TBD
+- fixed bug where sql execution script didn't commit to db.
+
 2021-04-08 version: 2.1.0
 - Added messages to xlsx_importer.py. Helpful on long running imports
 
