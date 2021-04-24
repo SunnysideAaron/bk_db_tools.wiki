@@ -12,6 +12,7 @@ Some misc notes on how this was built. Since things change so fast...
     * upload to pypi `py -m twine upload dist/*`
     * Additional notes: https://packaging.python.org/tutorials/packaging-projects/
     * https://ao.gl/how-to-package-a-python-app-pip-for-pypi/
+8. Update [[Changelog|Changelog]]
 
 ## Other
 https://docs.python.org/3/tutorial/venv.html
