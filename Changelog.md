@@ -1,4 +1,7 @@
 TBD version: TBD
+- ?
+
+2021-04-24 version: 2.1.1
 - fixed bug where sql execution script didn't commit to db.
 
 2021-04-08 version: 2.1.0
