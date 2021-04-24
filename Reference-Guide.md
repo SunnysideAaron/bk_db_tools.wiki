@@ -6,7 +6,7 @@
 * [XlsxImporter class](#XlsxImporter-class)
 * [Warning about openpyxl limitations](#Warning-about-openpyxl-limitations)
 
-**Note:** The [bk_sw_tools](https://github.com/SunnysideAaron/bk_sw_tools/wiki) project can provide examples on how to to use bk_db_tools. In additional to these classes, also provides examples for some common problems:
+**Note:** The [bk_sw_tools](https://github.com/SunnysideAaron/bk_sw_tools/wiki) project can provide examples on how to to use bk_db_tools. In addition it also provides examples for some common problems:
   * Importing from an API
   * Importing a JSON File
   * Creating a web page  
