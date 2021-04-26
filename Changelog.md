@@ -1,6 +1,9 @@
 TBD version: TBD
 - ?
 
+2021-04-26 version: 2.1.2
+- Adjusted requirements to python 3.7. Code does not work with python 3.6
+
 2021-04-24 version: 2.1.1
 - fixed bug where sql execution script didn't commit to db.
 
